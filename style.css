@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+    height: 100vh;
+    background: linear-gradient(-45deg, #ff9ff3, #f368e0, #ff6b9d, #ff8e8e, #a55eea);
+    background-size: 500% 500%;
+    animation: gradientShift 12s ease infinite;
+    position: relative;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 100%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Floating elements */
+.floating-elements {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.heart, .sparkle {
+    position: absolute;
+    animation: floatUp 10s linear infinite;
+}
+
+.heart {
+    color: #ff69b4;
+}
+
+.sparkle {
+    color: gold;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(100vh); opacity: 0; }
+    20% { opacity: 1; }
+    100% { transform: translateY(-100px); opacity: 0; }
+}
+
+/* Content */
+.content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.main-title {
+    font-size: 5rem;
+    font-weight: bold;
+    color: white;
+}
+
+.name-highlight {
+    font-size: 2.5rem;
+    color: gold;
+    margin-bottom: 20px;
+}
+
+.compliments {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.compliments-grid {
+    display: grid;
+    gap: 20px;
+}
+
+.compliment-item {
+    padding: 15px;
+    border-radius: 15px;
+    background: #f9f9f9;
+}
+
+.love-note {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+    color: white;
+}
